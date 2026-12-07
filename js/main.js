@@ -36,6 +36,20 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 });
 
+// --- Photo en ligne indisponible : on affiche l'illustration SVG à la place ---
+function useFallback(img) {
+  const fb = img.dataset.fallback;
+  if (fb && !img.src.endsWith(fb)) img.src = fb;
+}
+document.addEventListener("error", (e) => {
+  if (e.target.tagName === "IMG") useFallback(e.target);
+}, true);
+window.addEventListener("load", () => {
+  document.querySelectorAll("img[data-fallback]").forEach((img) => {
+    if (img.complete && img.naturalWidth === 0) useFallback(img);
+  });
+});
+
 // Formatage commun des prix (utilisé par les autres scripts)
 const formatPrice = (value) =>
   new Intl.NumberFormat("fr-FR", { style: "currency", currency: "XOF", maximumFractionDigits: 0 }).format(value);

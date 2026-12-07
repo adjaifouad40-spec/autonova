@@ -33,7 +33,8 @@ function specTable(rows, caption) {
 function buildGallery(v) {
   const media = [];
   (v.photos || []).forEach((file, i) => media.push({ kind: "image", src: URL.createObjectURL(file), alt: `${v.name}, photo ${i + 1}` }));
-  if (!media.length) media.push({ kind: "image", src: v.image || "images/suv-gris.svg", alt: `Illustration ${v.name}` });
+  if (!media.length && v.photo) media.push({ kind: "image", src: v.photo, fallback: fallbackUrl(v), alt: `Photo d'illustration ${v.name}` });
+  if (!media.length) media.push({ kind: "image", src: fallbackUrl(v), alt: `Illustration ${v.name}` });
   if (v.video) media.push({ kind: "video", src: URL.createObjectURL(v.video), alt: `Vidéo ${v.name}` });
 
   const wrap = el("div", "gallery");
@@ -51,6 +52,7 @@ function buildGallery(v) {
       stage.append(video);
     } else {
       const img = el("img");
+      if (item.fallback) img.dataset.fallback = item.fallback;
       img.src = item.src;
       img.alt = item.alt;
       stage.append(img);

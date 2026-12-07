@@ -230,7 +230,7 @@ p { margin: 0 0 14px; }
 .steps p { color: var(--muted); margin: 0; font-size: .95rem; }
 
 .split { display: grid; gap: 64px; grid-template-columns: 1fr 1fr; align-items: center; }
-.split img { border-radius: var(--radius); }
+.split img { border-radius: var(--radius); width: 100%; height: auto; aspect-ratio: 25 / 13; object-fit: cover; background: var(--bg-2); }
 .split h2 { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 900; letter-spacing: -0.03em; }
 .check-list { list-style: none; padding: 0; margin: 0 0 18px; border-top: 1px solid var(--line); }
 .check-list li { padding: 14px 0 14px 32px; position: relative; border-bottom: 1px solid var(--line); }

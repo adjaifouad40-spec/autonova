@@ -114,51 +114,51 @@ const STATIC_VEHICLES = [
     details: [],
   },
   {
-    id: "nova-city", name: "Nova City", brand: "Nova", type: "citadine", energy: "Essence", isNew: true, year: 2026, km: 0, price: 10500000,
-    image: "images/citadine-bleue.svg",
-    specs: spec([["Type", "Citadine 5 portes / 4 places"], ["Moteur", "1.0 essence, 3 cylindres"], ["Puissance", "75 ch"], ["Boîte", "Manuelle 5 rapports"], ["Consommation mixte", "5,1 L/100 km"], ["Réservoir", "35 L"], ["Longueur", "3 650 mm"], ["Largeur", "1 660 mm"]]),
+    id: "suzuki-swift", name: "Suzuki Swift 1.2 Hybrid", brand: "Suzuki", type: "citadine", energy: "Hybride", isNew: true, year: 2026, km: 0, price: 10500000,
+    image: "images/citadine-bleue.svg", photo: "https://images.unsplash.com/photo-1777998567525-b48a50c54d1c?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "Citadine 5 portes / 5 places"], ["Moteur", "1.2 Dualjet essence, 3 cylindres, micro-hybride 12 V"], ["Puissance", "83 ch (61 kW)"], ["Couple", "112 Nm"], ["Boîte", "Manuelle 5 rapports"], ["Consommation mixte", "Environ 4,4 L/100 km"], ["Réservoir", "37 L"], ["Longueur", "3 860 mm"], ["Largeur", "1 735 mm"]]),
     details: [["Garantie constructeur", "3 ans"], ["Délai de livraison", "2 semaines"]],
   },
   {
-    id: "nova-city-sun", name: "Nova City Sun", brand: "Nova", type: "citadine", energy: "Hybride", isNew: false, year: 2024, km: 12000, price: 8850000,
-    image: "images/citadine-jaune.svg",
-    specs: spec([["Type", "Citadine 5 portes / 4 places"], ["Moteur", "1.2 hybride"], ["Puissance", "90 ch"], ["Boîte", "Automatique"], ["Consommation mixte", "4,2 L/100 km"], ["Réservoir", "36 L"], ["Longueur", "3 700 mm"], ["Largeur", "1 680 mm"]]),
-    details: [["Année", "2024"], ["Kilométrage", "12 000 km"], ["Nombre de propriétaires", "1"], ["Historique d'entretien", "Carnet complet"]],
+    id: "honda-jazz", name: "Honda Jazz e:HEV", brand: "Honda", type: "citadine", energy: "Hybride", isNew: false, year: 2022, km: 38000, price: 12500000,
+    image: "images/citadine-jaune.svg", photo: "https://images.unsplash.com/photo-1794392146266-82809b063ce3?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "Citadine 5 portes / 5 places"], ["Moteur", "1.5 i-VTEC essence + 2 moteurs électriques (hybride non rechargeable)"], ["Puissance", "109 ch (80 kW)"], ["Couple", "253 Nm (moteur électrique)"], ["Boîte", "Automatique e-CVT"], ["Consommation mixte", "Environ 4,5 L/100 km"], ["Réservoir", "40 L"], ["Longueur", "4 044 mm"], ["Largeur", "1 694 mm"]]),
+    details: [["Année", "2022"], ["Kilométrage", "38 000 km"], ["Nombre de propriétaires", "1"], ["Historique d'entretien", "Carnet complet"]],
   },
   {
-    id: "nova-line", name: "Nova Line", brand: "Nova", type: "berline", energy: "Diesel", isNew: false, year: 2023, km: 34000, price: 14350000,
-    image: "images/berline-grise.svg",
-    specs: spec([["Type", "Berline 4 portes / 5 places"], ["Moteur", "1.6 diesel, 4 cylindres"], ["Puissance", "130 ch"], ["Boîte", "Manuelle 6 rapports"], ["Consommation mixte", "4,9 L/100 km"], ["Réservoir", "50 L"], ["Longueur", "4 600 mm"], ["Largeur", "1 800 mm"]]),
-    details: [["Année", "2023"], ["Kilométrage", "34 000 km"], ["Nombre de propriétaires", "1"], ["Dernier contrôle technique", "Janvier 2026, sans défaut"]],
+    id: "mercedes-classe-s-w221", name: "Mercedes-Benz Classe S 350 CDI", brand: "Mercedes-Benz", type: "berline", energy: "Diesel", isNew: false, year: 2011, km: 142000, price: 11000000,
+    image: "images/berline-grise.svg", photo: "https://images.unsplash.com/photo-1764089859664-30aa6919ef0b?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "Berline de luxe 4 portes / 5 places (génération W221)"], ["Moteur", "3.0 V6 diesel"], ["Puissance", "258 ch (190 kW)"], ["Couple", "620 Nm"], ["Boîte", "Automatique 7G-Tronic, 7 rapports"], ["Transmission", "Propulsion"], ["Consommation mixte", "Environ 6,8 L/100 km"], ["Réservoir", "90 L"], ["Longueur", "5 096 mm"], ["Largeur", "1 871 mm"]]),
+    details: [["Année", "2011"], ["Kilométrage", "142 000 km"], ["Nombre de propriétaires", "2"], ["Dernier contrôle technique", "Janvier 2026, sans défaut"]],
   },
   {
-    id: "nova-line-pure", name: "Nova Line Pure", brand: "Nova", type: "berline", energy: "Hybride", isNew: true, year: 2026, km: 0, price: 19650000,
-    image: "images/berline-blanche.svg",
-    specs: spec([["Type", "Berline 4 portes / 5 places"], ["Moteur", "1.8 hybride"], ["Puissance", "140 ch"], ["Boîte", "Automatique"], ["Consommation mixte", "4,5 L/100 km"], ["Réservoir", "43 L"], ["Longueur", "4 630 mm"], ["Largeur", "1 790 mm"]]),
-    details: [["Garantie constructeur", "5 ans"], ["Délai de livraison", "3 à 4 semaines"]],
+    id: "toyota-corolla-berline-hybride", name: "Toyota Corolla Berline Hybride", brand: "Toyota", type: "berline", energy: "Hybride", isNew: true, year: 2026, km: 0, price: 20000000,
+    image: "images/berline-blanche.svg", photo: "https://images.unsplash.com/photo-1623869675781-80aa31012a5a?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "Berline 4 portes / 5 places"], ["Moteur", "1.8 essence + moteur électrique (hybride non rechargeable)"], ["Puissance", "140 ch (103 kW)"], ["Boîte", "Automatique e-CVT"], ["Consommation mixte", "Environ 4,6 L/100 km"], ["Réservoir", "43 L"], ["Longueur", "4 630 mm"], ["Largeur", "1 780 mm"]]),
+    details: [["Garantie constructeur", "3 ans"], ["Délai de livraison", "3 à 4 semaines"]],
   },
   {
-    id: "nova-trek", name: "Nova Trek", brand: "Nova", type: "suv", energy: "Hybride", isNew: true, year: 2026, km: 0, price: 22650000,
-    image: "images/suv-rouge.svg",
-    specs: spec([["Type", "SUV 5 portes / 5 places"], ["Moteur", "1.6 hybride rechargeable"], ["Puissance", "180 ch"], ["Boîte", "Automatique"], ["Consommation mixte", "2,0 L/100 km"], ["Réservoir", "45 L"], ["Longueur", "4 500 mm"], ["Largeur", "1 860 mm"]]),
+    id: "hyundai-santa-fe-hev", name: "Hyundai Santa Fe 1.6 T-GDi HEV", brand: "Hyundai", type: "suv", energy: "Hybride", isNew: true, year: 2026, km: 0, price: 32000000,
+    image: "images/suv-rouge.svg", photo: "https://images.unsplash.com/photo-1777015287010-9ce336660dab?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "SUV 5 portes / 7 places"], ["Moteur", "1.6 turbo essence + moteur électrique (hybride non rechargeable)"], ["Puissance", "215 ch"], ["Couple", "367 Nm"], ["Boîte", "Automatique 6 rapports"], ["0–100 km/h", "Environ 9,3 s"], ["Vitesse maximale", "180 km/h"], ["Longueur", "4 830 mm"], ["Largeur", "1 900 mm"], ["Empattement", "2 815 mm"]]),
     details: [["Garantie constructeur", "5 ans"], ["Délai de livraison", "4 semaines"]],
   },
   {
-    id: "nova-trek-black", name: "Nova Trek Black", brand: "Nova", type: "suv", energy: "Diesel", isNew: false, year: 2022, km: 51000, price: 16350000,
-    image: "images/suv-noir.svg",
-    specs: spec([["Type", "SUV 5 portes / 5 places"], ["Moteur", "2.0 diesel, 4 cylindres"], ["Puissance", "150 ch"], ["Boîte", "Automatique 8 rapports"], ["Consommation mixte", "5,8 L/100 km"], ["Réservoir", "55 L"], ["Longueur", "4 520 mm"], ["Largeur", "1 860 mm"]]),
+    id: "volkswagen-taos", name: "Volkswagen Taos 1.5 TSI", brand: "Volkswagen", type: "suv", energy: "Essence", isNew: false, year: 2022, km: 51000, price: 16500000,
+    image: "images/suv-noir.svg", photo: "https://images.unsplash.com/photo-1645791608315-5f3aae17efdb?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "SUV compact 5 portes / 5 places"], ["Moteur", "1.5 TSI turbo essence, 4 cylindres"], ["Puissance", "160 ch"], ["Couple", "250 Nm"], ["Boîte", "Automatique 8 rapports"], ["Transmission", "Traction avant"], ["Consommation mixte", "Environ 7,5 L/100 km"], ["Réservoir", "50 L"], ["Longueur", "4 466 mm"], ["Largeur", "1 841 mm"]]),
     details: [["Année", "2022"], ["Kilométrage", "51 000 km"], ["Nombre de propriétaires", "2"], ["Historique d'entretien", "Révisions en concession"]],
   },
   {
-    id: "nova-e", name: "Nova E", brand: "Nova", type: "electrique", energy: "Électrique", isNew: true, year: 2026, km: 0, price: 20950000,
-    image: "images/electrique-verte.svg",
-    specs: spec([["Type", "Compacte 5 portes / 5 places"], ["Moteur", "Électrique"], ["Puissance", "204 ch"], ["Boîte", "Automatique"], ["Autonomie", "420 km"], ["Batterie", "60 kWh"], ["Longueur", "4 300 mm"], ["Largeur", "1 810 mm"]]),
-    details: [["Garantie constructeur", "5 ans, batterie 8 ans"], ["Délai de livraison", "3 semaines"]],
+    id: "opel-mokka-electric", name: "Opel Mokka Electric", brand: "Opel", type: "electrique", energy: "Électrique", isNew: true, year: 2026, km: 0, price: 25000000,
+    image: "images/electrique-verte.svg", photo: "https://images.unsplash.com/photo-1767949374275-953c7096454e?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "SUV urbain 5 portes / 5 places"], ["Moteur", "Électrique"], ["Puissance", "156 ch (115 kW)"], ["Couple", "260 Nm"], ["Boîte", "Automatique (1 rapport)"], ["Batterie", "54 kWh (51 kWh utiles)"], ["Autonomie", "Environ 406 km (WLTP)"], ["Longueur", "4 151 mm"], ["Largeur", "1 791 mm"]]),
+    details: [["Garantie constructeur", "2 ans, batterie 8 ans"], ["Délai de livraison", "3 semaines"]],
   },
   {
-    id: "nova-e-long-range", name: "Nova E Long Range", brand: "Nova", type: "electrique", energy: "Électrique", isNew: false, year: 2024, km: 9000, price: 24200000,
-    image: "images/electrique-bleue.svg",
-    specs: spec([["Type", "Compacte 5 portes / 5 places"], ["Moteur", "Électrique"], ["Puissance", "231 ch"], ["Boîte", "Automatique"], ["Autonomie", "540 km"], ["Batterie", "77 kWh"], ["Longueur", "4 300 mm"], ["Largeur", "1 810 mm"]]),
+    id: "volkswagen-id3-pro-s", name: "Volkswagen ID.3 Pro S", brand: "Volkswagen", type: "electrique", energy: "Électrique", isNew: false, year: 2024, km: 9000, price: 21000000,
+    image: "images/electrique-bleue.svg", photo: "https://images.unsplash.com/photo-1767949374120-098159f02be9?auto=format&fit=crop&w=1200&q=75",
+    specs: spec([["Type", "Compacte 5 portes / 5 places"], ["Moteur", "Électrique, à l'arrière"], ["Puissance", "204 ch (150 kW)"], ["Couple", "310 Nm"], ["Boîte", "Automatique (1 rapport)"], ["Batterie", "77 kWh utiles"], ["Autonomie", "Environ 550 km (WLTP)"], ["Longueur", "4 261 mm"], ["Largeur", "1 809 mm"]]),
     details: [["Année", "2024"], ["Kilométrage", "9 000 km"], ["Nombre de propriétaires", "1"], ["État général", "Comme neuve"]],
   },
 ];
@@ -215,11 +215,15 @@ async function getVehicle(id) {
   return all.find((v) => v.id === id) || null;
 }
 
-// Image principale : la 1re photo envoyée, sinon l'illustration
+// Image principale : la 1re photo envoyée, sinon la photo Unsplash,
+// sinon l'illustration SVG
 function coverUrl(v) {
   if (v.photos && v.photos.length) return URL.createObjectURL(v.photos[0]);
-  return v.image || "images/suv-gris.svg";
+  return v.photo || v.image || "images/suv-gris.svg";
 }
+
+// Illustration de secours si la photo en ligne ne charge pas
+const fallbackUrl = (v) => v.image || "images/suv-gris.svg";
 
 // "Dongfeng Aeolus Mage 1.5T" → "dongfeng-aeolus-mage-1-5t"
 function slugify(text) {
@@ -313,6 +317,7 @@ function renderCarCard(car) {
   photo.tabIndex = -1;
   photo.setAttribute("aria-hidden", "true");
   const img = document.createElement("img");
+  img.dataset.fallback = fallbackUrl(car);
   img.src = coverUrl(car);
   img.alt = "";
   img.loading = "lazy";

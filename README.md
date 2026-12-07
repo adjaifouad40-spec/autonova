@@ -36,7 +36,7 @@ Projet de fin de formation (Lab Phase « Marketing Website ») — GOMYCODE, *In
 ## ✨ Fonctionnalités JavaScript
 - Menu mobile (bouton ☰), et apparition des sections au défilement (`IntersectionObserver`)
 - Catalogue généré à partir d'un tableau de données, avec filtres et tri en direct
-- Filtres et formulaires pré-remplis par l'URL : `catalogue.html?type=suv`, `inscription.html?modele=Nova%20Trek`
+- Filtres et formulaires pré-remplis par l'URL : `catalogue.html?type=suv`, `inscription.html?modele=Hyundai%20Santa%20Fe%201.6%20T-GDi%20HEV`
 - « Vendre ma voiture » : demande validée champ par champ, avec photos, puis visible dans l'Espace vendeur. « Créer la fiche » pré-remplit une fiche d'occasion
 - Estimation de reprise avec décote selon l'âge, le kilométrage et l'état
 - Validation des formulaires avec des règles déclarées dans le HTML (`data-rules="required email"`), messages sous chaque champ, puis confirmation
@@ -63,7 +63,7 @@ js/vendre.js         formulaire « Vendre ma voiture »
 js/accueil.js        sélection de voitures de l'accueil
 js/reprise.js        estimation de reprise
 js/forms.js          validation des formulaires
-images/              illustrations SVG
+images/              illustrations SVG (secours si une photo Unsplash ne charge pas)
 spec.md              spécifications détaillées
 ```
 
@@ -77,9 +77,24 @@ HTML5 sémantique · CSS3 (variables, Flexbox, Grid, media queries) · JavaScrip
 Lien « Aller au contenu », `aria-current` sur la page active, `label` reliés à chaque champ, messages d'erreur sous les champs, focus visible, animations désactivées si `prefers-reduced-motion` est activé.
 
 ## ⚠️ À savoir
-- AutoNova et ses coordonnées sont **fictifs**. Les modèles « Nova » et leurs prix sont fictifs ; la fiche Dongfeng Aeolus Mage reprend des données publiées, indicatives.
+- AutoNova et ses coordonnées sont **fictifs**. Les voitures du catalogue sont des **modèles réels** (Suzuki, Honda, Mercedes-Benz, Toyota, Hyundai, Volkswagen, Opel, Dongfeng). Leurs caractéristiques reprennent les données publiées par les constructeurs ; les prix en F CFA sont **indicatifs**, et l'année, le kilométrage et l'historique des occasions sont inventés pour la démonstration.
 - Le site est statique : les formulaires sont validés puis affichent une confirmation, mais **aucune donnée n'est envoyée**.
-- Les images sont des illustrations SVG. Pour mettre de vraies photos, remplacez les fichiers dans `images/`.
+- Les photos viennent d'**Unsplash** (licence Unsplash : usage gratuit, y compris commercial, sans autorisation à demander). Elles sont chargées depuis le CDN d'Unsplash. Si une photo ne charge pas, le site affiche à la place l'illustration SVG du dossier `images/`. Chaque photo montre le modèle de la fiche ; la couleur et les options peuvent différer.
+- La fiche Dongfeng Aeolus Mage garde son illustration SVG en attendant de vraies photos du modèle, pour ne pas montrer une autre voiture sous son nom.
+
+## 📷 Crédits photos (Unsplash)
+| Emplacement | Photographe | Photo |
+|---|---|---|
+| Accueil (hero, Volkswagen Taos) | Zac Gudakov | [Lme_aDugnVQ](https://unsplash.com/fr/photos/Lme_aDugnVQ) |
+| Suzuki Swift | Ionut Vlad | [Opu5OoMb1pU](https://unsplash.com/fr/photos/Opu5OoMb1pU) |
+| Honda Jazz e:HEV | proudlyswazi | [Vo2uRtjyDxI](https://unsplash.com/fr/photos/Vo2uRtjyDxI) |
+| Mercedes-Benz Classe S (W221) | Ilya Godze | [TxaKLQQmN2Y](https://unsplash.com/fr/photos/TxaKLQQmN2Y) |
+| Toyota Corolla Berline Hybride | Bestami Sarıkaya | [73XAgT8DOpo](https://unsplash.com/fr/photos/73XAgT8DOpo) |
+| Hyundai Santa Fe | Dmytro Vynohradov | [DkGP-zAbAPQ](https://unsplash.com/fr/photos/DkGP-zAbAPQ) |
+| Volkswagen Taos | Zac Gudakov | [UjSyBfqC6bA](https://unsplash.com/fr/photos/UjSyBfqC6bA) |
+| Opel Mokka Electric | Autotrader UK | [rBxw_aQedmk](https://unsplash.com/fr/photos/rBxw_aQedmk) |
+| Volkswagen ID.3 | Autotrader UK | [C-uDQzjsY7o](https://unsplash.com/fr/photos/C-uDQzjsY7o) |
+| Garantie & livraison | Vitaly Gariev | [mXo2EpTE7MY](https://unsplash.com/fr/photos/mXo2EpTE7MY) |
 
 🔍 Voir les spécifications détaillées dans [spec.md](./spec.md).
 

@@ -32,7 +32,7 @@ La barre de navigation est identique sur toutes les pages, et `aria-current="pag
 ## 5. Données
 ```js
 // js/catalogue.js
-{ name: "Nova Trek", type: "suv", energy: "Hybride", year: 2025, km: 0, price: 34500, image: "suv-rouge.svg", isNew: true }
+{ id: "hyundai-santa-fe-hev", name: "Hyundai Santa Fe 1.6 T-GDi HEV", type: "suv", energy: "Hybride", year: 2026, km: 0, price: 32000000, image: "images/suv-rouge.svg", photo: "https://images.unsplash.com/…", isNew: true }
 ```
 Le catalogue compte 8 véhicules. Les types sont `citadine`, `berline`, `suv` et `electrique`.
 

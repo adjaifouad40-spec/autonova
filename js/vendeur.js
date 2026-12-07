@@ -336,7 +336,7 @@ function fillForm(v) {
 
 // ---------- Export : texte à coller dans js/vehicules.js pour publier ----------
 function exportVehicle(v) {
-  const data = { id: v.id, name: v.name, brand: v.brand, type: v.type, energy: v.energy, isNew: v.isNew, year: v.year, km: v.km, price: v.price, image: v.image, specs: v.specs, details: v.details };
+  const data = { id: v.id, name: v.name, brand: v.brand, type: v.type, energy: v.energy, isNew: v.isNew, year: v.year, km: v.km, price: v.price, image: v.image, photo: v.photo, specs: v.specs, details: v.details };
   const box = document.getElementById("export-box");
   const text = document.getElementById("export-text");
   text.value = JSON.stringify(data, null, 2) + ",";
