@@ -536,3 +536,6 @@ a { text-underline-offset: 3px; }
 .form-head { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; margin-bottom: 28px; }
 .form-head .logo { font-size: 1.7rem; }
 .form-head h2 { margin: 0; }
+
+.form-success.is-error { color: var(--error); border-left-color: var(--error); background: #EEF1F8; }
+.hp-field { position: absolute !important; left: -9999px; width: 1px !important; height: 1px; opacity: 0; pointer-events: none; }

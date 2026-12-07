@@ -49,20 +49,53 @@ function setupForm(form) {
     });
   });
 
-  form.addEventListener("submit", (event) => {
+  function showStatus(text, isError) {
+    success.textContent = text;
+    success.classList.add("visible");
+    success.classList.toggle("is-error", Boolean(isError));
+    success.focus();
+  }
+
+  form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const results = [...fields].map(validateField);
     if (results.includes(false)) {
       form.querySelector("[aria-invalid='true']").focus();
       return;
     }
-    // Site statique : pas de serveur. On affiche une confirmation.
     const firstName = form.querySelector("[name='prenom']")?.value.trim();
-    success.textContent = form.dataset.success.replace("{prenom}", firstName || "");
-    success.classList.add("visible");
+
+    // Formulaire relié à une adresse e-mail (data-endpoint) : on envoie vraiment
+    if (form.dataset.endpoint) {
+      const button = form.querySelector("[type='submit']");
+      const label = button.textContent;
+      button.disabled = true;
+      button.textContent = "Envoi…";
+      try {
+        const data = Object.fromEntries(new FormData(form));
+        data._subject = `AutoNova : ${data.sujet || "nouveau message"} (${firstName})`;
+        data._replyto = data.email;
+        data._template = "table";
+        const response = await fetch(form.dataset.endpoint, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(data),
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok || String(result.success) === "false") throw new Error(result.message || response.status);
+      } catch (error) {
+        showStatus("Le message n'est pas parti. Vérifie ta connexion et réessaie, ou écris-nous directement par e-mail.", true);
+        return;
+      } finally {
+        button.disabled = false;
+        button.textContent = label;
+      }
+    }
+
+    // Sinon (site statique) : simple confirmation
+    showStatus(form.dataset.success.replace("{prenom}", firstName || ""));
     form.reset();
     fields.forEach((f) => f.removeAttribute("aria-invalid"));
-    success.focus();
   });
 }
 

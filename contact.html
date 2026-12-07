@@ -6,7 +6,7 @@
   <meta name="description" content="Contacte un conseiller AutoNova par formulaire, téléphone ou e-mail.">
   <title>Contact — AutoNova</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/style.css?v=3">
+  <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
   <a class="skip-link" href="#contenu">Aller au contenu</a>
@@ -38,6 +38,7 @@
     <section class="section">
       <div class="container split">
         <form id="contact-form" class="panel" data-validate novalidate
+              data-endpoint="https://formsubmit.co/ajax/adjaifouad40@gmail.com"
               data-success="Merci {prenom}, ton message est bien parti. On te répond sous 24 h.">
           <h2>Envoyer un message</h2>
           <div class="form-grid">
@@ -70,7 +71,8 @@
             </div>
           </div>
           <button class="btn" type="submit">Envoyer</button>
-          <p class="disclaimer">Démonstration : aucune donnée n'est envoyée ni enregistrée.</p>
+          <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <p class="disclaimer">Ton message est envoyé directement à l'équipe AutoNova par e-mail.</p>
           <p class="form-success" role="status" tabindex="-1"></p>
         </form>
 
@@ -78,7 +80,7 @@
           <h2>Nos coordonnées</h2>
           <ul class="contact-info">
             <li><div><strong>Téléphone</strong><br>01 23 45 67 89 (numéro fictif)<br>du lundi au samedi, de 9 h à 19 h</div></li>
-            <li><div><strong>E-mail</strong><br>contact@autonova.example</div></li>
+            <li><div><strong>E-mail</strong><br><a href="mailto:adjaifouad40@gmail.com">adjaifouad40@gmail.com</a></div></li>
             <li><div><strong>Agence</strong><br>12 avenue des Moteurs (adresse fictive)</div></li>
           </ul>
         </div>
@@ -118,6 +120,6 @@
   </footer>
 
   <script src="js/main.js?v=2"></script>
-  <script src="js/forms.js?v=2"></script>
+  <script src="js/forms.js?v=4"></script>
 </body>
 </html>
