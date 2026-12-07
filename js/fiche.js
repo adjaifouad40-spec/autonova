@@ -93,7 +93,7 @@ function render(v) {
   const crumb = el("p", "breadcrumb");
   const a1 = el("a", "", "Accueil"); a1.href = "index.html";
   const a2 = el("a", "", "Catalogue"); a2.href = "catalogue.html";
-  crumb.append(a1, " › ", a2, " › ", v.name);
+  crumb.append(a1, " › ", a2, " › ", el("span", "crumb-current", v.name));
   const badge = el("span", "condition-badge " + (v.isNew ? "is-new" : "is-used"), v.isNew ? "Neuf" : "Occasion");
   const h1 = el("h1", "", v.name);
   const sub = el("p", "", [typeRow && typeRow[1], v.energy, v.isNew ? null : v.km ? `${v.km.toLocaleString("fr-FR")} km` : null, v.isNew ? null : v.year].filter(Boolean).join(" · "));
